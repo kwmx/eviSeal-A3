@@ -1,0 +1,8 @@
+work/
+inputs/
+reference/
+evidence/
+.git/
+*.zip
+*.pem
+*.key

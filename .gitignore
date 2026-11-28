@@ -1,0 +1,10 @@
+/work/
+vault/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+!reference/*.pub.pem
+# Synthetic packages, public references and selected evidence are trackable.
