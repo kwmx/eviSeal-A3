@@ -116,7 +116,7 @@ The Windows harness and this repository's original test plan use different IDs. 
 | [`ground_truth.csv`](ground_truth.csv) | Test conditions and how ground truth was established, independently of ProofTrail |
 | [`Dockerfile`](Dockerfile), [`scripts/`](scripts/) | Fedora image, replay script and capture helper |
 | [`fixtures/`](fixtures/), [`fixtures.csv`](fixtures.csv) | Synthetic source files and their hashes |
-| [`docs/lab.md`](docs/lab.md) | Manual step-by-step procedure, written before the runs |
+| [`docs/lab.md`](docs/lab.md) | How the Fedora cross-check was produced and how to replay it |
 | [`docs/windows-harness.md`](docs/windows-harness.md) | Details of the Windows suite and the CFReDS dataset |
 | [`docs/submission.md`](docs/submission.md) | Where each A3 requirement is met |
 

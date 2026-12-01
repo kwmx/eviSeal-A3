@@ -2,7 +2,7 @@
 
 Repository: https://github.com/kwmx/eviSeal-A3
 Final evidence commit: `936de2a2e95a92f43387ca8994fd8b9b964f63a6` (raw results, harness, README)
-Submitted state: tag `a3-submission` (evidence commit plus the Windows line-ending fix found by the clean-clone test)
+Submitted state: tag `a3-submission` (evidence commit plus later fixes to scripts and documentation; results unchanged)
 Lab setup revision: `f97c8117bbb4` (original Dockerfile)
 
 ## Where each A3 requirement is met
@@ -16,11 +16,13 @@ Lab setup revision: `f97c8117bbb4` (original Dockerfile)
 | Baseline execution evidence: outputs, logs, measured results | `evidence/windows/raw/`, `evidence/fedora/five-checks.zip`, `run_results.csv` |
 | Analysis of problems and limitations | `README.md` (root-cause table); report sections 4–5 |
 
-## Final checks before freezing the commit
+## Checks completed on 1 December 2026
 
-- [ ] `sha256sum evidence/fedora/five-checks.zip` equals `source_bundle_sha256` in `run_results.csv` and the hash in report Appendix A.3.
-- [ ] `evidence/windows/raw/results.csv` has 63 data rows.
-- [ ] `git ls-files | grep -Ei 'vault|\.key$|private'` prints nothing.
-- [ ] A fresh clone builds `harness/Dockerfile` and `bash harness/run_baseline.sh` reproduces the 11 / 10 / 0 summary.
-- [x] The final commit hash is written above.
-- [ ] The report cites the tag `a3-submission` and its commit hash.
+| Check | Result |
+|---|---|
+| SHA-256 of `evidence/fedora/five-checks.zip` | `59fa3e32…`; matches `source_bundle_sha256` in `run_results.csv` and report Appendix A.4 |
+| `sha256sum -c SHA256SUMS` inside the bundle | All lines OK |
+| Rows in `evidence/windows/raw/results.csv` | 63 (21 scenarios × 3) |
+| Private keys, vaults or disk images in the repository | None |
+| Fresh clone on Windows, `harness/Dockerfile` rebuilt, `REPS=1 bash harness/run_baseline.sh` | 11 correct, 10 incorrect acceptances, 0 incorrect rejections. The first attempt exposed a line-ending problem in `harness/cases.csv`, fixed in the tagged commit. |
+| Report cover and reference [2] | Cite tag `a3-submission` |

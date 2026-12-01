@@ -1,5 +1,2 @@
 fixture_id,path,state,size_bytes,sha256,privacy_classification,permission_basis,known_biases
 F01,fixtures/evidence.txt,SUPPLIED_SYNTHETIC_FIXTURE,31,9cb2bd7e0da676bafb0b2ee0512d96705828cbdb3a9503ba10afc88419cb4655,Synthetic non-case data,Created for the lab,Small plain-text fixture; not representative of real evidence
-F02,fixtures/ext4-root/a.txt,SUPPLIED_SYNTHETIC_FIXTURE,27,8e3f6c0f64ed2feb3b76cc2d816e3cfdcbba0e3a080933d8bb76adfe0eaa44a5,Synthetic non-case data,Created for the lab,Small plain-text fixture; not representative of real evidence
-F03,fixtures/ext4-root/b.txt,SUPPLIED_SYNTHETIC_FIXTURE,26,b8fbf20c4248c859cd61254ae180e7a3e2faaf3a48d1b03b95cf8d1943237bd9,Synthetic non-case data,Created for the lab,Small plain-text fixture; not representative of real evidence
-F04,inputs/T05-ext4.img,PLANNED_NOT_CREATED,8388608,,Synthetic non-case data,Create from supplied fixtures,Optional single ext4 profile; image hash must be measured after creation

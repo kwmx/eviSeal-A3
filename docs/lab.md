@@ -1,97 +1,55 @@
-# Lab guide
+# Fedora cross-check procedure
 
-## Build the baseline
+This page describes how the five Fedora runs in [`../evidence/fedora/five-checks.zip`](../evidence/fedora/five-checks.zip) were produced on 30 November 2026, and how to replay them. The full 21-scenario Windows suite is described in [`windows-harness.md`](windows-harness.md).
 
-A2 used Windows 11, Docker Desktop, `rust:1.100-bookworm`, ProofTrail 0.2.0 and the Rust `pt-verify` 0.2.0 executable. We use the Rust verifier, not the separate Python verifier. Python is only used to capture runs. The ext4 tools and capture helper are additions to the A2 environment.
+## Environment
 
-From the repository root in PowerShell:
+The image is built from the root [`Dockerfile`](../Dockerfile):
+- base `rust:1.100-bookworm`;
+- `prooftrail` 0.2.0 and `prooftrail-verify` 0.2.0, installed with `cargo install --locked`;
+- Python 3 and GNU time.
 
-```powershell
-docker build --progress=plain -t eviseal-prooftrail-a3:0.2.0 . > evidence/build.stdout.txt 2> evidence/build.stderr.txt
-if ($LASTEXITCODE -ne 0) { throw "Build failed; inspect the build logs." }
-docker image inspect eviseal-prooftrail-a3:0.2.0 > evidence/docker-image-inspect.json
-docker image inspect rust:1.100-bookworm > evidence/base-image-inspect.json
-New-Item -ItemType Directory -Force -Path work | Out-Null
-docker run --rm -it --network none --mount "type=bind,source=$($PWD.Path),target=/workspace" --workdir /workspace/work eviseal-prooftrail-a3:0.2.0 bash
-```
+The runs used the Rust verifier `pt-verify`. Python only captures the runs. The run was offline (`--network none`) and used only the synthetic fixture `fixtures/evidence.txt`.
 
-On Linux or macOS with a POSIX shell:
+## What the replay script does
 
-```sh
-docker build --progress=plain -t eviseal-prooftrail-a3:0.2.0 . > evidence/build.stdout.txt 2> evidence/build.stderr.txt &&
-docker image inspect eviseal-prooftrail-a3:0.2.0 > evidence/docker-image-inspect.json &&
-docker image inspect rust:1.100-bookworm > evidence/base-image-inspect.json &&
-mkdir -p work &&
-docker run --rm -it --network none --mount "type=bind,source=$PWD,target=/workspace" --workdir /workspace/work eviseal-prooftrail-a3:0.2.0 bash
-```
+[`../scripts/finish_fedora_checks.sh`](../scripts/finish_fedora_checks.sh) runs these steps in a new vault:
 
-Record the resolved base image digest, built image ID and package versions. If the historical base tag is unavailable, agree on a replacement and document it before running the baseline. After a successful build, freeze the resolved base digest for subsequent builds. Cargo installs request the release lockfiles, but the base tag and apt packages are mutable.
+1. Creates an Ed25519 key `examiner-01` and copies its public key to `reference/`, outside the package.
+2. **N1.** Acquires the fixture with a signed intake event and exports the case.
+3. **T1.** Copies N1 and flips one bit at byte 0 of the embedded exhibit. The signed manifest is kept.
+4. **T2.** Copies N1 and removes `cover.md`, which the manifest lists.
+5. **Mutation record.** Before verification, records the changed member, the offset, the bytes and hashes before and after, and checks that every other member is byte-identical to N1. The record is saved as `mutation-record.json`, or `ground-truth/T2.json` in the original bundle.
+6. **P2 and N2.** Exports a second case, adds a signed analysis event, and exports the case again. The first export is P2 (older) and the second is N2 (current).
+7. **Checkpoint.** Reads one checkpoint from the live ledger after the second export. Both P2 and N2 are verified against this same checkpoint.
 
-## Record tool versions
+Each verification goes through [`../scripts/capture_verify.py`](../scripts/capture_verify.py). It runs `pt-verify --json` with the public key, plus the checkpoint for P2 and N2, and returns the verifier's exit code. It stops if the output directory already exists, if the run exceeds 120 s, or if the archive is larger than 64 MiB.
 
-Inside the container:
+## Files recorded for each run
 
-```sh
-prooftrail --version > /workspace/evidence/prooftrail-version.txt
-pt-verify --version > /workspace/evidence/pt-verify-version.txt
-pt-verify --help > /workspace/evidence/pt-verify-help.txt
-rustc --version > /workspace/evidence/rustc-version.txt
-cargo --version > /workspace/evidence/cargo-version.txt
-cargo install --list > /workspace/evidence/cargo-installed.txt
-dpkg-query -W > /workspace/evidence/os-packages.txt
-```
-
-Copy `environment.template.json` to `environment.json` and record the actual environment and setup effort.
-
-## T01 — intact package
-
-Start with a fresh work directory and vault. Inside the container:
-
-```sh
-prooftrail init
-prooftrail keys generate --id examiner-a3 --alg ed25519
-prooftrail case create a3-case-001
-prooftrail acquire a3-case-001 /workspace/fixtures/evidence.txt --actor examiner-a3 --sign
-prooftrail export a3-case-001 --out /workspace/inputs/T01-untouched.zip --sign examiner-a3 --actor examiner-a3
-cp vault/keys/examiner-a3.pub.pem /workspace/reference/examiner-a3.pub.pem
-prooftrail ledger checkpoint > /workspace/reference/T01-checkpoint.txt
-```
-
-Record the package hash and size in `ground_truth.csv`. The receiving tester should obtain the public key and checkpoint independently of the archive and document their provenance in `reference/`. Check that the retained checkpoint has the format `NUMBER:64_HEX_DIGEST`.
-
-Replace `YOUR_NAME` with your name and capture the first run:
-
-```sh
-python3 /workspace/scripts/capture_verify.py \
-  --test-id T01 --run-id 01 --observer YOUR_NAME --environment-id ENV-A3-001 \
-  --archive /workspace/inputs/T01-untouched.zip \
-  --public-key /workspace/reference/examiner-a3.pub.pem \
-  --checkpoint-file /workspace/reference/T01-checkpoint.txt \
-  --out /workspace/evidence/T01/run-01
-```
-
-Review the report, including individual checks, warnings and skips. An exit code alone does not establish acceptance.
-
-## Remaining core tests
-
-Use the conditions in `ground_truth.csv` and preserve T01 as the control. For T02 (modified exhibit) and T03 (missing member), work with separate synthetic copies and record the independent fixture observations before verification. For T04, compare an older and current export against one independently retained checkpoint from the producer ledger after the current export. Use the same key, environment and verifier configuration for both runs. Record the export order and custody update in the evidence directory.
-
-Reuse the capture command with the appropriate test ID, archive, reference and output directory. Optional T05 is described in [the ext4 guide](../OPTIONAL_EXT4.md). T06 compares package validity with the receiver's expected case context.
-
-## Record the runs
-
-The capture helper creates a new directory for each run and refuses to overwrite existing output. It defaults to a 120-second timeout and a 64 MiB archive limit.
-
-| File | Contents |
+| File | Content |
 | --- | --- |
-| `report.json` | Raw verifier stdout |
+| `report.json` | Raw verifier JSON output |
 | `stderr.txt` | Verifier diagnostics |
 | `command.json` | Executed arguments |
-| `metadata.json` | Input hashes, execution status, timing and result metadata |
-| `metrics.txt` | GNU time measurements, when available |
+| `metadata.json` | Input hashes, exit code, capture status and timing |
+| `metrics.txt` | GNU time measurements, including peak memory in KiB |
 
-Fill `run_results.csv` from these files and the individual verifier checks. Record warnings and skips even when the exit code is zero. A timeout or invalid JSON is an execution problem, not automatically an integrity failure.
+[`../run_results.csv`](../run_results.csv) has one row per run. Each row links to its `report.json` inside the bundle and records the result, the exit code, and every warning and skipped check.
 
-GNU time measures the verifier inside the container, excluding build and container startup. Peak RSS is in KiB. Without GNU time, record wall time only. Leave unmeasured values blank. For repeat runs, reuse identical archive bytes and assign a new run ID and output directory.
+## Replay
 
-The proposed eviSeal policy is a separate decision model, not an observed implementation result or a claim that ProofTrail packages satisfy an eviSeal schema.
+```sh
+docker build -t eviseal-prooftrail-a3:0.2.0 .
+docker run --rm -it --network none --user "$(id -u):$(id -g)" \
+  -e HOME=/tmp -v "${PWD}:/workspace:Z" -w /workspace \
+  eviseal-prooftrail-a3:0.2.0 bash scripts/finish_fedora_checks.sh
+```
+
+The script asks for a vault passphrase and a key passphrase. Choose disposable values; they protect only the lab vault.
+
+The script writes the run to two places:
+- **Public outputs** go to `evidence/fedora/replays/<run-id>/`: packages, the public key, the checkpoint, the mutation record and the run files.
+- **The private vault** stays under `work/fedora/`, which Git ignores.
+
+Keys, hashes and timestamps differ from the original run. The outcomes should match: N1 passed, T1 failed, T2 failed, P2 passed with a `ledger_chain` warning, and N2 passed.
