@@ -1,9 +1,11 @@
-# Run evidence
+# Evidence
 
-Save raw outputs under `evidence/<test-id>/run-<run-id>/`. The capture script creates this directory for each verification run. Keep preparation logs and independent observations alongside the run directories.
+| Folder | Environment | Content |
+|---|---|---|
+| [`windows/raw/`](windows/raw/) | Windows 11 + Docker Desktop (WSL2), 28–29 Nov 2026 | Raw outputs of the 21-scenario suite (3 repetitions) and the performance runs. See [`windows/README.md`](windows/README.md). |
+| [`windows/windows_scenario_summary.csv`](windows/windows_scenario_summary.csv) | Windows | One row per scenario, with links to the raw rows and JSON reports |
+| [`fedora/five-checks.zip`](fedora/five-checks.zip) | Fedora + Docker, 30 Nov 2026 | Five packages, per-run reports, public key, checkpoint, ground truth, provenance and `SHA256SUMS`. Indexed by [`../run_results.csv`](../run_results.csv). |
 
-Link each run from `../run_results.csv` and record the corresponding input in `../ground_truth.csv`.
+Check the Fedora bundle with `sha256sum evidence/fedora/five-checks.zip`. The value must equal `source_bundle_sha256` in `run_results.csv`. Then unzip it and run `sha256sum -c SHA256SUMS` inside `five-checks/`.
 
-If screenshots are useful, add them under `screenshots/` and record the test/run, image path, corresponding raw log, capture date and observer here. Screenshots supplement raw outputs and measurements.
-
-Review all files before sharing. Exclude private keys, vault contents, unrelated terminal history and real investigation evidence.
+No vault contents, private keys or real investigation evidence are included. Screenshots in the report are supporting material only; the raw files here are the evidence.

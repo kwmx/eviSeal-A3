@@ -1,0 +1,492 @@
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 4aee37f5b04666082590c6984f048dc1b3b33fe0a78068b703634a8a651aa463
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-1K.bin as ev-42ea1d70b72d801f (sealed original)
+  size      1024 bytes
+  sha256    42ea1d70b72d801f08c66215395157fae6c82546f858c74eabe2b8ae4c4c889d
+  sha3-256  3478a872a2c756f3b7cb64ff43f89a9f0ce128e67591b2f7b9c9bdf91db24b67
+  md5       13cbb565b0eb635bcee6902f288e3889   (legacy, not relied on)
+  sha1      d762ce8bf82b5a6aeca8cf6c5ffeaa079fef30e8   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 66771fa659a0273a2c87ed86bbdcb2a2845726bcbc042d9bd8275360164f4859
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 66771fa659a0273a2c87ed86bbdcb2a2845726bcbc042d9bd8275360164f4859
+
+Package structure ................. VALID   (13 files, 15446 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 4aee37f5b0466608…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 528a6bc3faa6deac…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): d7966e6e963563177da3a563ba2a7de6f8b53f32ad034582e51911d4f73e5c37
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-1K.bin as ev-42ea1d70b72d801f (sealed original)
+  size      1024 bytes
+  sha256    42ea1d70b72d801f08c66215395157fae6c82546f858c74eabe2b8ae4c4c889d
+  sha3-256  3478a872a2c756f3b7cb64ff43f89a9f0ce128e67591b2f7b9c9bdf91db24b67
+  md5       13cbb565b0eb635bcee6902f288e3889   (legacy, not relied on)
+  sha1      d762ce8bf82b5a6aeca8cf6c5ffeaa079fef30e8   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): b49d7d9d887db94d1b972c8a0b2b6bbe7c7430d0871e663f47034d2bd6c2acee
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . b49d7d9d887db94d1b972c8a0b2b6bbe7c7430d0871e663f47034d2bd6c2acee
+
+Package structure ................. VALID   (13 files, 15446 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint d7966e6e96356317…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 33e9e1f3289de148…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 3b2dfd867aa56f06ef1bd13eac87e978182b957d85dc41fd61862cdfadb0778e
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-1K.bin as ev-42ea1d70b72d801f (sealed original)
+  size      1024 bytes
+  sha256    42ea1d70b72d801f08c66215395157fae6c82546f858c74eabe2b8ae4c4c889d
+  sha3-256  3478a872a2c756f3b7cb64ff43f89a9f0ce128e67591b2f7b9c9bdf91db24b67
+  md5       13cbb565b0eb635bcee6902f288e3889   (legacy, not relied on)
+  sha1      d762ce8bf82b5a6aeca8cf6c5ffeaa079fef30e8   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 8b96b93d756d586cf1e1fa299939d069b59721aa1d2b4634bd190ed8d3e63c36
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 8b96b93d756d586cf1e1fa299939d069b59721aa1d2b4634bd190ed8d3e63c36
+
+Package structure ................. VALID   (13 files, 15446 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 3b2dfd867aa56f06…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 42a0846cf66556e5…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 4d299f8cf8a9cf03c173cc7b1ce141fb8eca1360223bbc0e6106232c945b499f
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-8M.bin as ev-68d3980f25d51d30 (sealed original)
+  size      8388608 bytes
+  sha256    68d3980f25d51d308db5c4fa774a014a70c03e68fad2aa0ee1b12f371050fe23
+  sha3-256  7d7f87d4db10e7494ac99c16ac36d9ca7ee83b0002b665a059f591dfa6b4e7b8
+  md5       4ecd692807349beb7f81e0ecaf8e3801   (legacy, not relied on)
+  sha1      7b5a44b2f6722dd81290cebb077621514819868a   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): dc02f614b1ab2ae0572503d87fd971477aa45f153570047f42ad995407599ae7
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . dc02f614b1ab2ae0572503d87fd971477aa45f153570047f42ad995407599ae7
+
+Package structure ................. VALID   (13 files, 8403042 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 4d299f8cf8a9cf03…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head cb1603175399a25a…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 2d11679c01eb04a8ffb3c04cb46cbb83daa7d9582b42fc24f0b77e618d41c342
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-8M.bin as ev-68d3980f25d51d30 (sealed original)
+  size      8388608 bytes
+  sha256    68d3980f25d51d308db5c4fa774a014a70c03e68fad2aa0ee1b12f371050fe23
+  sha3-256  7d7f87d4db10e7494ac99c16ac36d9ca7ee83b0002b665a059f591dfa6b4e7b8
+  md5       4ecd692807349beb7f81e0ecaf8e3801   (legacy, not relied on)
+  sha1      7b5a44b2f6722dd81290cebb077621514819868a   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 5499025986195e6a537ac6bf5f42f027abbc196ef37e7d70c89084d531b77a6a
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 5499025986195e6a537ac6bf5f42f027abbc196ef37e7d70c89084d531b77a6a
+
+Package structure ................. VALID   (13 files, 8403042 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 2d11679c01eb04a8…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 18d10b9e509f43c3…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 3f106da399007ddc8227a7cbb877671b4ba951abf7856e79a933202bbe8fc970
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-8M.bin as ev-68d3980f25d51d30 (sealed original)
+  size      8388608 bytes
+  sha256    68d3980f25d51d308db5c4fa774a014a70c03e68fad2aa0ee1b12f371050fe23
+  sha3-256  7d7f87d4db10e7494ac99c16ac36d9ca7ee83b0002b665a059f591dfa6b4e7b8
+  md5       4ecd692807349beb7f81e0ecaf8e3801   (legacy, not relied on)
+  sha1      7b5a44b2f6722dd81290cebb077621514819868a   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): a78209e05cb55c8f5da53900cc6249e2bb7c43f94045f5cff6835d24491071ef
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . a78209e05cb55c8f5da53900cc6249e2bb7c43f94045f5cff6835d24491071ef
+
+Package structure ................. VALID   (13 files, 8403042 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 3f106da399007ddc…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head d844195218c76df2…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): a3cc794ad158c9a319dd45fef4a286e84b8a20d615db92fbad30ef6de7b901d1
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-128M.bin as ev-052fe57f40764ec2 (sealed original)
+  size      134217728 bytes
+  sha256    052fe57f40764ec2995a8be9f119912015681151a32eba332d12a800eca09300
+  sha3-256  ddb363eb8752f36bc91de1d6c18007de590145c775321a3c620656518721ae3e
+  md5       979f608bf44d06e66d500d6a52b06d5b   (legacy, not relied on)
+  sha1      4c155fc453c977f804c3fb61da2d5ef0474c9a4f   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): ac9e89f77ca917f8deab31b4857326a4286c51345517a60cc5b181362fe5d646
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . ac9e89f77ca917f8deab31b4857326a4286c51345517a60cc5b181362fe5d646
+
+Package structure ................. VALID   (13 files, 134232186 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint a3cc794ad158c9a3…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 87a02d808309c749…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 3546bb44394b7b0a293e5c825d2b2c0c30f5420160bdd81000b9581fb0daa4d4
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-128M.bin as ev-052fe57f40764ec2 (sealed original)
+  size      134217728 bytes
+  sha256    052fe57f40764ec2995a8be9f119912015681151a32eba332d12a800eca09300
+  sha3-256  ddb363eb8752f36bc91de1d6c18007de590145c775321a3c620656518721ae3e
+  md5       979f608bf44d06e66d500d6a52b06d5b   (legacy, not relied on)
+  sha1      4c155fc453c977f804c3fb61da2d5ef0474c9a4f   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): eeae8fb76ba566b4f74255074f1a3b19bb0a1ee41b12f479adc696453b474800
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . eeae8fb76ba566b4f74255074f1a3b19bb0a1ee41b12f479adc696453b474800
+
+Package structure ................. VALID   (13 files, 134232186 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 3546bb44394b7b0a…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 639f1949384735f7…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 8816f886e332be343a920d51312f48ef02701bff917a9f8c43cec5b2ca7d70e6
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/results/perf-inputs/input-128M.bin as ev-052fe57f40764ec2 (sealed original)
+  size      134217728 bytes
+  sha256    052fe57f40764ec2995a8be9f119912015681151a32eba332d12a800eca09300
+  sha3-256  ddb363eb8752f36bc91de1d6c18007de590145c775321a3c620656518721ae3e
+  md5       979f608bf44d06e66d500d6a52b06d5b   (legacy, not relied on)
+  sha1      4c155fc453c977f804c3fb61da2d5ef0474c9a4f   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): d11c8fdd49450d314e8d68ca784a9771d854fed98542bb9af822d98a611b706f
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . d11c8fdd49450d314e8d68ca784a9771d854fed98542bb9af822d98a611b706f
+
+Package structure ................. VALID   (13 files, 134232186 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 8816f886e332be34…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 6ab942ccbac77932…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 9d693e0b10dde36a09df7dd3b09f9bd2d1947ed326e9d6296615fc040ca36795
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/data/dfr-15-ext4-p3.dd as ev-ca7cfcffcbba7477 (sealed original)
+  size      333432832 bytes
+  sha256    ca7cfcffcbba74771c8a484d8bd6f920ad37e301692b060ac9ebae8bc7152e37
+  sha3-256  708c85a812fbd9b346a471b328ee525b3795426d05ab0ac7d2246030de371034
+  md5       9789e804ce41285a31f689e8b104a474   (legacy, not relied on)
+  sha1      fcf10aaa6eda258e54bbc617bccd727539f22269   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 6a427b4520942b38bdce9b36297b8d8f7ddce0644009f02040eb1fa09bfc9eaa
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 6a427b4520942b38bdce9b36297b8d8f7ddce0644009f02040eb1fa09bfc9eaa
+
+Package structure ................. VALID   (13 files, 333447314 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 9d693e0b10dde36a…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head c6787b6443c750a3…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 177255110abe75c73ffd14a009f277a8b812df2e2406927d295219b3178467cc
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/data/dfr-15-ext4-p3.dd as ev-ca7cfcffcbba7477 (sealed original)
+  size      333432832 bytes
+  sha256    ca7cfcffcbba74771c8a484d8bd6f920ad37e301692b060ac9ebae8bc7152e37
+  sha3-256  708c85a812fbd9b346a471b328ee525b3795426d05ab0ac7d2246030de371034
+  md5       9789e804ce41285a31f689e8b104a474   (legacy, not relied on)
+  sha1      fcf10aaa6eda258e54bbc617bccd727539f22269   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 30154a3c348715b1cd3aa0a85482c8e28701f2a640da7d17ea9475b106cf48ba
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 30154a3c348715b1cd3aa0a85482c8e28701f2a640da7d17ea9475b106cf48ba
+
+Package structure ................. VALID   (13 files, 333447314 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint 177255110abe75c7…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 281ed8ec51a49f3b…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): eb2dcc44a77e797602edf5dc4f0f3481bf1f1b4d39ecefe163505cd3d20acde6
+  public key: vault/keys/examiner-01.pub.pem
+created case case-perf (genesis 94b05fdfc6764f6770e225d4030a0b33620c5ccf223b89d368fd05536861e0eb)
+acquired /workspace/data/dfr-15-ext4-p3.dd as ev-ca7cfcffcbba7477 (sealed original)
+  size      333432832 bytes
+  sha256    ca7cfcffcbba74771c8a484d8bd6f920ad37e301692b060ac9ebae8bc7152e37
+  sha3-256  708c85a812fbd9b346a471b328ee525b3795426d05ab0ac7d2246030de371034
+  md5       9789e804ce41285a31f689e8b104a474   (legacy, not relied on)
+  sha1      fcf10aaa6eda258e54bbc617bccd727539f22269   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported pkg.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 78c966767f7f0fe930fca6607ec519e30d3d06d95524df5cc4f01d646a00d2ff
+  signer examiner-01 (ed25519)
+verify with: pt-verify pkg.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... pkg.zip
+Fingerprint . 78c966767f7f0fe930fca6607ec519e30d3d06d95524df5cc4f01d646a00d2ff
+
+Package structure ................. VALID   (13 files, 333447314 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint eb2dcc44a77e7976…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head 1e263ec8f080fde4…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED

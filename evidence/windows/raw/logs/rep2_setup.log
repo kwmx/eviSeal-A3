@@ -1,0 +1,238 @@
+initialised vault at vault
+  master key: Argon2id m=65536 KiB t=3 p=1 (simulated KMS)
+  backends:   store/a, store/b (AES-256-GCM STREAM, 1 MiB chunks)
+  ledger:     vault/ledger/ledger.db
+generated ed25519 key examiner-01
+  fingerprint (SHA-256 of SPKI DER): 6ab32428a48af4c46f5dba97436c5952c44d8ed3794c7a2b0819662873c81cda
+  public key: vault/keys/examiner-01.pub.pem
+generated ed25519 key examiner-02
+  fingerprint (SHA-256 of SPKI DER): c9de93ee5b257f88a7425b35f02289b0e90743a2b4cadd1c6cf953b266e4d56f
+  public key: vault/keys/examiner-02.pub.pem
+generated ed25519 key leader-01
+  fingerprint (SHA-256 of SPKI DER): 4b3c4490e0fd9402f8eb1115d7ef4feb3565fd5e37a03e886d15c87704d6e468
+  public key: vault/keys/leader-01.pub.pem
+generated ed25519 key investigator-02
+  fingerprint (SHA-256 of SPKI DER): 93f20021841db8298c5218bcebaf5d14ae17ab298093999101b72879f6a77cdd
+  public key: vault/keys/investigator-02.pub.pem
+generated ed25519 key intruder-03
+  fingerprint (SHA-256 of SPKI DER): 7468092923b048fbdc3d2980633d13241a45674b9cbd84a726ece40b4260a212
+  public key: vault/keys/intruder-03.pub.pem
+created case case-n1 (genesis 6711a44fd0c13250695dce110d1ad54671a6a62d120a46d556416953b26ff069)
+acquired n1.txt as ev-ecb6bbc72639f8c4 (sealed original)
+  size      30 bytes
+  sha256    ecb6bbc72639f8c4516bc1f2bf0c4643c299c50ca26692fbf1e547fed91a1c87
+  sha3-256  4f997041697131b516c58954a926bf4a9819938a54daab11403dd6afa3e599b6
+  md5       95e9ee1355a3ffdec80b6f2371dff72a   (legacy, not relied on)
+  sha1      9cea237a935e5e983da36f1358409eae75e5a6d0   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported N1.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 5ddca3c57fd295b7c13731076b6c618cc6996c11f9a939166057c0ad278ed6f1
+  signer examiner-01 (ed25519)
+verify with: pt-verify N1.zip --pubkey vault/keys/examiner-01.pub.pem
+exported T5.zip (14 files, 1 exhibits, 4 events, export event seq 4)
+  package fingerprint SHA256(0x03 || manifest.json): 03fffc94a0eeebd6ba7dc8f30e558800a9e2167216d13e979d24c849fa6fd02d
+  signer examiner-02 (ed25519)
+verify with: pt-verify T5.zip --pubkey vault/keys/examiner-02.pub.pem
+created case case-p1 (genesis 3cacfbda0c6de723566fd093b3fb63d734a88d803d79e90f64a985432ba5407d)
+acquired p1.txt as ev-5285603be6d28194 (sealed original)
+  size      30 bytes
+  sha256    5285603be6d28194e934ac71b5ee83d6d3830b78c0a01a4caceee1c46750e241
+  sha3-256  7e72f87b5787e564df7a856189db5458ef1b4d57e26e6fa251c3d9e1a5bd1c05
+  md5       c9031660ea48edd5af2958ecf2112ac8   (legacy, not relied on)
+  sha1      aed01cc024e0a42f02a8ff9b8c5eab78711e03e7   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported P1.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 2fedcbf0c9eafbceb9a7475ff80580b851ef6b1ef2acb4c544ed861e00a72082
+  signer examiner-01 (ed25519)
+verify with: pt-verify P1.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-other (genesis c7cb226a55b1fc22601fed3a2afef907476b0409e3332bac3117321ca5e9e63a)
+acquired other.txt as ev-e0ba4a02aaa7dc4b (sealed original)
+  size      25 bytes
+  sha256    e0ba4a02aaa7dc4b85613d5c2c9440c2ab02f98876e5f5b466de431d861ed02e
+  sha3-256  adc4eb082a90b68abe2a8027934c4fe354429e1e73cc0e110fda0f8c9ee1e4ed
+  md5       f5af8b000f782e2f44a9889a613c5d5c   (legacy, not relied on)
+  sha1      1d47f0bdf4c71277128c43fd2e6699adb18cb40c   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported other.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 428d73a74206eed5e539f2fa5b6b2b70b8254379115b29301924390cef07bf70
+  signer examiner-01 (ed25519)
+verify with: pt-verify other.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-p2 (genesis c7fe385bb67e2c73e66684ef4e4927d19bee154b0245c12371d3175b79e76368)
+acquired p2.txt as ev-1564aa2e86bae1b5 (sealed original)
+  size      30 bytes
+  sha256    1564aa2e86bae1b5529459d417abf9c78411edc242a1d38c76ea43fe13b91419
+  sha3-256  a9a9523a2160c6c872385c0552904ab976c5e7f4e9b09ff913be57308c13a7c4
+  md5       feb6f0ee8190f176337d28bb7a961a53   (legacy, not relied on)
+  sha1      50c354e8a2e639ef1cf8525cdeea929934d052c6   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported P2-v1.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 8a720a0e7ad37c296a64c7b141c5ccd04d0b34ebc891dc1f287b3badd65204c5
+  signer examiner-01 (ed25519)
+verify with: pt-verify P2-v1.zip --pubkey vault/keys/examiner-01.pub.pem
+appended analysis event seq 4 record_hash 7c0fcbe7bd898d34fbb485a0755d914546b0593a318f44a4a33ca544c79779e9 (signed)
+exported P2-v2.zip (13 files, 1 exhibits, 5 events, export event seq 5)
+  package fingerprint SHA256(0x03 || manifest.json): 20c2e4d3afc49e938186c6d6f6397f7d30b7a4237b22e7737ffcb3563b05cd55
+  signer examiner-01 (ed25519)
+verify with: pt-verify P2-v2.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-p3 (genesis c3bd130ce5672a791d8ae5043ee55a1510a7766cd6fb44da77688bb1863abc82)
+acquired p3.txt as ev-fd9b8cae0d559eed (sealed original)
+  size      30 bytes
+  sha256    fd9b8cae0d559eed5a5f07fbacff0481afb21e73f11b6925235071f2d7b7dde6
+  sha3-256  f289b3bb6cbf9ea17d02110ad9c27d1418253f970ffa4a785317d2c406de5eb7
+  md5       a58c25303adbdce43526f095fe23238c   (legacy, not relied on)
+  sha1      b73045aedbb530d405ce259830d0bc52cb4e7551   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported P3.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 55bb2b6d28ebb12d4611768467b81d586ad0030993d5600b996a04bf861ecd23
+  signer examiner-01 (ed25519)
+  WARNING: batch(es) [7] not yet anchored (offline); the package records them as queued
+verify with: pt-verify P3.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-p4 (genesis 33dd96b1e664234357c0644b188ce4c4d21bf4c13a487509a2d54883efb37730)
+acquired p4.txt as ev-ca1d04bb2ba4e36d (sealed original)
+  size      30 bytes
+  sha256    ca1d04bb2ba4e36d8a25a4f8e41c0a892555d2a3bbadc5823dd17fba0964aeb9
+  sha3-256  0890ea7aefa16aad8abf489031770a82510d897cf60a7f5a881e7464e6b050ea
+  md5       579562cd72d4838735c527bdba64e072   (legacy, not relied on)
+  sha1      2e6eac96fd69168a3e33bb99cef46fac28b78e34   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported P4.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 0226e4851ef1a0f330ef1ff949b48fc841c1b53de2029770ddff47e47eb305ce
+  signer examiner-01 (ed25519)
+verify with: pt-verify P4.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-p5 (genesis 9d9858bf53852c1c9178721bd459ca56d7c0a52cc6ae05435c50eff1b7437e03)
+acquired p5.txt as ev-576209dca1b10a7e (sealed original)
+  size      30 bytes
+  sha256    576209dca1b10a7ea913864c51df3987c1505cc9f1fdc3fbe9b1fa20752e9b85
+  sha3-256  7bf104092c38ebab065c928587f07acf8a43fab176e9b7b838641887a885ef92
+  md5       d857767944c143dba0448a31c0034ab3   (legacy, not relied on)
+  sha1      b7e4f8b6d6a4a2a2aaa184af66b6df15303b150b   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1
+exported P5.zip (13 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 02772397929bb76597d37003c87d3f37e297f6ed3fa62da3de0db370d0ebcae2
+  signer examiner-01 (ed25519)
+verify with: pt-verify P5.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-p6 (genesis c8022d6e2967883b85b67176056d64009f9942d5d368a15aeb3a431aaf3d208c)
+acquired p6.txt as ev-28ccc32457f4cb30 (sealed original)
+  size      30 bytes
+  sha256    28ccc32457f4cb30df61890b25f7786b52c11b92327f2a7b2b256b652322f13d
+  sha3-256  3eca02ef3c9c9efc70de0ab9b4b9903c921c396108f1fac1a17354295460cdde
+  md5       90fbe30437ce708c75ad71f0c22b7491   (legacy, not relied on)
+  sha1      6d56a41fde2f26db4312e330ee49f54cc1f10a3b   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+exported P6.zip (12 files, 1 exhibits, 2 events, export event seq 2)
+  package fingerprint SHA256(0x03 || manifest.json): 167c4f0db931736ca6e3de9f40034caafc3e195ea08553ec40e734a6f6ea4663
+  signer examiner-01 (ed25519)
+  exhibits written to P6.zip.exhibits
+verify with: pt-verify P6.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-a1 (genesis 2b67a0dedca3ca9fd12d7b7d4acd64d016ecda3b02233cf3d554e381c2b235ce)
+acquired a1.txt as ev-a9981186e3ea76ed (sealed original)
+  size      30 bytes
+  sha256    a9981186e3ea76ed07be06b4f6957699f623e4512c4b96ea79e390af4d5d44f3
+  sha3-256  f48be4178ef8a4bc7b27ff3ed2d16658489bfabb8d8cfe70071db48974d52b0a
+  md5       791ed676cde7b46ba2dbf0fb402ffe24   (legacy, not relied on)
+  sha1      a1ff5b1922121038728a5f7b6dae588032395071   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+authorization auth-2 (W-A1) for investigator-02: access,export on * from 2026-11-28T20:56:06Z to 2027-12-31T23:59:59Z; recorded as seq 2
+case case-a1 is now under warrant enforcement
+exported A1.zip (15 files, 1 exhibits, 3 events, export event seq 3)
+  package fingerprint SHA256(0x03 || manifest.json): 4d2df1f20b6c63663378192ce860df6243eea1274d7e5a7eafd51c0eff056cc3
+  signer investigator-02 (ed25519)
+verify with: pt-verify A1.zip --pubkey vault/keys/investigator-02.pub.pem
+created case case-a2 (genesis b820ed71066cea34236d9cfff79b884fed7e5945773018311a7bfb202341ed70)
+acquired a2-notes.txt as ev-eebc2035da677130 (sealed original)
+  size      27 bytes
+  sha256    eebc2035da6771308f2b9558482dedd3ecc6db3c949b5b0665b3d18a50f71145
+  sha3-256  1a082b79b6c1bb07aae086fc1ea78d319c210fa6a0afc8b1809515c045660a1c
+  md5       17c8a194fd4ebf8465d57fac5d0939d6   (legacy, not relied on)
+  sha1      89e33e7cd6a0294c114079bfa66a4f378cd39961   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+acquired a2-disk.bin as ev-137dcb5a75c29ecc (sealed original)
+  size      200000 bytes
+  sha256    137dcb5a75c29ecc6047c71ddbdc0e9901234f9f9ee7be8dad14738c3d9e3be1
+  sha3-256  fd8a17a8a1ee78acb9020f064a9131ac8ce4d9a7b7e43736729d8b5301cd13c1
+  md5       4befe5ca3c2e0ae2474815617d666ff2   (legacy, not relied on)
+  sha1      db5504ed380846743896439fcc3a30a3f3e8fa05   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 2 (signed)
+authorization auth-3 (W-A2) for investigator-02: access,export on ev-eebc2035da677130 from 2026-11-28T20:56:08Z to 2027-12-31T23:59:59Z; recorded as seq 3
+case case-a2 is now under warrant enforcement
+exported A2.zip (15 files, 2 exhibits, 4 events, export event seq 4)
+  package fingerprint SHA256(0x03 || manifest.json): 6aca58cf3ab5df3008c7514e31f11735db7bc0f49b82eb7542d15bf14df0be8b
+  signer investigator-02 (ed25519)
+verify with: pt-verify A2.zip --pubkey vault/keys/investigator-02.pub.pem
+created case case-a3 (genesis 8fb430f3293f3f1e80410ddd3cabfae438a9b54842c5a42469cc43a6678b5007)
+acquired a3.txt as ev-9f4999457fbf6742 (sealed original)
+  size      30 bytes
+  sha256    9f4999457fbf6742f638b9f1d44246549f0eb947d515a8f117303967170c19ac
+  sha3-256  1d93b07b29d8e3b0be71cc94362729ade0aed1544d57630b5b088245695fa2a4
+  md5       2f4e28165a4763e2d3513efef1edcb9d   (legacy, not relied on)
+  sha1      06edc86a933e5a39b4c96aba769c0923bdcaee84   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+authorization auth-2 (W-A3) for investigator-02: access on * from 2026-11-28T20:56:10Z to 2027-12-31T23:59:59Z; recorded as seq 2
+case case-a3 is now under warrant enforcement
+created case case-a4 (genesis 29d8bd323526f76ab0fc794d316e3c1bf1deb403cdeafc49bdb383f6680220e8)
+acquired a4.txt as ev-a3d7398daf6df09b (sealed original)
+  size      30 bytes
+  sha256    a3d7398daf6df09b39c5521ece2291e67c52ff006fa4695440c6d339c7ed8f46
+  sha3-256  78b0cd7eb5b007ab5ce57170be01c1117697800253d8233aea132cd919a3efa5
+  md5       ae9d589f731a0f99dad7b2a6ee8d116a   (legacy, not relied on)
+  sha1      541e072944e7b2d8ddc60ddc9156f873efc4827c   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+authorization auth-2 (W-A4) for investigator-02: access,export on * from 2026-11-28T20:56:12Z to 2027-12-31T23:59:59Z; recorded as seq 2
+case case-a4 is now under warrant enforcement
+exported A4.zip (14 files, 1 exhibits, 3 events, export event seq 3)
+  package fingerprint SHA256(0x03 || manifest.json): 9d92fad07335ce6578f8d28fb4278a269b5bd8a3aa228f6fb212aeff5fd61e37
+  signer investigator-02 (ed25519)
+verify with: pt-verify A4.zip --pubkey vault/keys/investigator-02.pub.pem
+created case case-n3 (genesis aa25625ac2ce1385bcfb5b304732599a0cd6da839c62bd046d966b83af21a14b)
+acquired n3.img as ev-04a244a603297601 (sealed original)
+  size      8388608 bytes
+  sha256    04a244a603297601c2d0a62c08b76cc03f43e612faf83ba07de0e0503240212c
+  sha3-256  2a6c27cd9fd8c2acad1e1db90015d22511212efb70c55084d8442e0140f4fd72
+  md5       4a217c8e377a90185ae758e3b2acf458   (legacy, not relied on)
+  sha1      29c5b5cb225d7ec8ccbc5cfd57308a384fc5abbd   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+derived ev-309c745e8397da82 from ev-04a244a603297601 (extracted:/a.txt)
+  size      7 bytes
+  sha256    309c745e8397da822745f5d6650d69526169efbe221d5fb7ac94f52d43d5de2d
+  sha3-256  86a0891abd479735a1ef55342d24ee104715a7bbfddbf1ef33b9d5d7d8cf1582
+  md5       6259889dd7c84a56a7452be176538fe3   (legacy, not relied on)
+  sha1      216bd36e8777911d580a4f6ee5305adeaea60101   (legacy, not relied on)
+  custody   derive event seq 2
+exported N3.zip (14 files, 2 exhibits, 3 events, export event seq 3)
+  package fingerprint SHA256(0x03 || manifest.json): 0b7c5165129eb919a8fd7dad1c3302f9501cc6a71e8d7e6033a80f0cda0fac02
+  signer examiner-01 (ed25519)
+verify with: pt-verify N3.zip --pubkey vault/keys/examiner-01.pub.pem
+created case case-i1 (genesis 6544460984096770b572f4108cb136d0704b068946555f97b547f1ee7dec84d9)
+acquired i1.img as ev-66dd6ed4ed763df3 (sealed original)
+  size      8388608 bytes
+  sha256    66dd6ed4ed763df3e75dba314f3ae3b619a6f89768f4aca96eda74de87423569
+  sha3-256  61b1d973810ba89f015b3efdd5dff21c347f184fb1c34ea9fa0959a958d09226
+  md5       109e01955569f2fdee1cea41bee6617f   (legacy, not relied on)
+  sha1      a753ff9526f83d629fa728499cb0500bcd3076f6   (legacy, not relied on)
+  storage   Stored in backends a + b
+  custody   intake event seq 1 (signed)
+derived ev-eb901041c86da49a from ev-66dd6ed4ed763df3 (extracted:/fake.txt)
+  size      37 bytes
+  sha256    eb901041c86da49ac91e75c48ddc9a0a6c1739eda7db4390096d111b4979b5c7
+  sha3-256  78712ac736244485a0864b6bd05232313e4cfd5af50f067fe924a0dfdf70e5b2
+  md5       d86e6511158f4d144136e3eb16badb3f   (legacy, not relied on)
+  sha1      9bf31d08b19909e236431210401581511669c55b   (legacy, not relied on)
+  custody   derive event seq 2
+exported I1.zip (14 files, 2 exhibits, 3 events, export event seq 3)
+  package fingerprint SHA256(0x03 || manifest.json): 562c7c75bb913d1e496ac8efbb6638f89b0828ad1a0dd12daba17036bd8c6ccc
+  signer examiner-01 (ed25519)
+verify with: pt-verify I1.zip --pubkey vault/keys/examiner-01.pub.pem

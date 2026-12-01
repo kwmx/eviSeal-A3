@@ -1,0 +1,5 @@
+# Keep scripts runnable inside the Linux container when the repo is cloned on Windows
+*.sh   text eol=lf
+*.py   text eol=lf
+Dockerfile text eol=lf
+*.zip  binary

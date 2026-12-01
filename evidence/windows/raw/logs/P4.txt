@@ -1,0 +1,23 @@
+$ pt-verify P4.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... P4.zip
+Fingerprint . 8961d930ab0f28c58ec337e01a303e1a1836543ae6db914820d69e3349fbd337
+
+Package structure ................. VALID   (13 files, 17391 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint e89ef8dc4c22e947…)
+Manifest file digests ............. VALID   (11/11 files)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head f8cffa8b798268cc…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (8 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION PASSED
+exit code: 0

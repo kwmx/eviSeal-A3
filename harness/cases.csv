@@ -1,0 +1,22 @@
+case_id,category,description,expected_decision,measured_step
+N1,normal,Untouched signed package,Accept,verify
+N2,normal,Current package version verified against a matching checkpoint,Accept,verify
+N3,normal,ext4 image with a genuine extraction recorded as derived,Accept,verify
+T1,negative,Exhibit file modified after export,Reject,verify
+T2,negative,Package file removed after export,Reject,verify
+T3,negative,Verified with the wrong public key,Reject,verify
+T4,negative,Verified with no public key,Reject,verify
+T5,negative,Package signed by a different examiner,Reject,verify
+T6,negative,Case ID edited in the signed manifest,Reject,verify
+T7,negative,Last custody event removed,Reject,verify
+P1,security-positive,Freshness cannot be confirmed against a later checkpoint,Hold,verify
+P2,security-positive,Older package version after newer custody events,Reject,verify
+P3,security-positive,Ledger offline and batch not anchored,Hold,verify
+P4,security-positive,Valid package from a different case than expected,Reject,verify
+P5,security-positive,Package with an unsigned intake event,Reject,verify
+P6,security-positive,External exhibits not supplied to the verifier,Hold,verify
+A1,approval,Grant recorded as leader-01 but signed with key intruder-03,Reject,verify
+A2,approval,Grant limited to one item but case export contains a second item,Reject,verify
+A3,approval,Access-only grant then export attempted,Reject,export
+A4,approval,Grant issued by the holder to themselves,Reject,verify
+I1,image,ext4 file never in the image recorded as extracted,Hold,verify

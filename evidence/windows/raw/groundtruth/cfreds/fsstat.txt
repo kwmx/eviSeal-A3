@@ -1,0 +1,546 @@
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: Ext4
+Volume Name: ext4
+Volume ID: d9907755df9a4b954d48f77ff61544b0
+
+Last Written at: 2012-02-06 01:21:46 (UTC)
+Last Checked at: 2012-02-06 01:17:37 (UTC)
+
+Last Mounted at: 2012-02-06 01:21:45 (UTC)
+Unmounted properly
+Last mounted on: /mnt
+
+Source OS: Linux
+Dynamic Structure
+Compat Features: Journal, Ext Attributes, Resize Inode, Dir Index
+InCompat Features: Filetype, Extents, Flexible Block Groups, 
+Read Only Compat Features: Sparse Super, Huge File, Extra Inode Size
+
+Journal ID: 00
+Journal Inode: 8
+
+METADATA INFORMATION
+--------------------------------------------
+Inode Range: 1 - 81601
+Root Directory: 2
+Free Inodes: 81582
+Inode Size: 128
+
+CONTENT INFORMATION
+--------------------------------------------
+Block Groups Per Flex Group: 16
+Block Range: 0 - 325615
+Block Size: 1024
+Reserved Blocks Before Block Groups: 1
+Free Blocks: 305039
+
+BLOCK GROUP INFORMATION
+--------------------------------------------
+Number of Block Groups: 40
+Inodes per group: 2040
+Blocks per group: 8192
+
+Group: 0:
+  Inode Range: 1 - 2040
+  Block Range: 1 - 8192
+  Layout:
+    Super Block: 1 - 1
+    Group Descriptor Table: 2 - 3
+    Group Descriptor Growth Blocks: 4 - 259
+    Data bitmap: 260 - 260
+    Inode bitmap: 276 - 276
+    Inode Table: 292 - 546
+    Data Blocks: 547 - 8192
+  Free Inodes: 2024 (99%)
+  Free Blocks: 3806 (46%)
+  Total Directories: 2
+
+Group: 1:
+  Inode Range: 2041 - 4080
+  Block Range: 8193 - 16384
+  Layout:
+    Super Block: 8193 - 8193
+    Group Descriptor Table: 8194 - 8195
+    Group Descriptor Growth Blocks: 8196 - 8451
+    Data bitmap: 261 - 261
+    Inode bitmap: 277 - 277
+    Inode Table: 547 - 801
+    Data Blocks: 802 - 16384
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7921 (96%)
+  Total Directories: 0
+
+Group: 2:
+  Inode Range: 4081 - 6120
+  Block Range: 16385 - 24576
+  Layout:
+    Data bitmap: 262 - 262
+    Inode bitmap: 278 - 278
+    Inode Table: 802 - 1056
+    Data Blocks: 1057 - 24576
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 3:
+  Inode Range: 6121 - 8160
+  Block Range: 24577 - 32768
+  Layout:
+    Super Block: 24577 - 24577
+    Group Descriptor Table: 24578 - 24579
+    Group Descriptor Growth Blocks: 24580 - 24835
+    Data bitmap: 263 - 263
+    Inode bitmap: 279 - 279
+    Inode Table: 1057 - 1311
+    Data Blocks: 1312 - 32768
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 4:
+  Inode Range: 8161 - 10200
+  Block Range: 32769 - 40960
+  Layout:
+    Data bitmap: 264 - 264
+    Inode bitmap: 280 - 280
+    Inode Table: 1312 - 1566
+    Data Blocks: 1567 - 40960
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 5:
+  Inode Range: 10201 - 12240
+  Block Range: 40961 - 49152
+  Layout:
+    Super Block: 40961 - 40961
+    Group Descriptor Table: 40962 - 40963
+    Group Descriptor Growth Blocks: 40964 - 41219
+    Data bitmap: 265 - 265
+    Inode bitmap: 281 - 281
+    Inode Table: 1567 - 1821
+    Data Blocks: 1822 - 49152
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 6:
+  Inode Range: 12241 - 14280
+  Block Range: 49153 - 57344
+  Layout:
+    Data bitmap: 266 - 266
+    Inode bitmap: 282 - 282
+    Inode Table: 1822 - 2076
+    Data Blocks: 2077 - 57344
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 7:
+  Inode Range: 14281 - 16320
+  Block Range: 57345 - 65536
+  Layout:
+    Super Block: 57345 - 57345
+    Group Descriptor Table: 57346 - 57347
+    Group Descriptor Growth Blocks: 57348 - 57603
+    Data bitmap: 267 - 267
+    Inode bitmap: 283 - 283
+    Inode Table: 2077 - 2331
+    Data Blocks: 2332 - 65536
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 8:
+  Inode Range: 16321 - 18360
+  Block Range: 65537 - 73728
+  Layout:
+    Data bitmap: 268 - 268
+    Inode bitmap: 284 - 284
+    Inode Table: 2332 - 2586
+    Data Blocks: 2587 - 73728
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 9:
+  Inode Range: 18361 - 20400
+  Block Range: 73729 - 81920
+  Layout:
+    Super Block: 73729 - 73729
+    Group Descriptor Table: 73730 - 73731
+    Group Descriptor Growth Blocks: 73732 - 73987
+    Data bitmap: 269 - 269
+    Inode bitmap: 285 - 285
+    Inode Table: 2587 - 2841
+    Data Blocks: 2842 - 81920
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 10:
+  Inode Range: 20401 - 22440
+  Block Range: 81921 - 90112
+  Layout:
+    Data bitmap: 270 - 270
+    Inode bitmap: 286 - 286
+    Inode Table: 2842 - 3096
+    Data Blocks: 3097 - 90112
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 11:
+  Inode Range: 22441 - 24480
+  Block Range: 90113 - 98304
+  Layout:
+    Data bitmap: 271 - 271
+    Inode bitmap: 287 - 287
+    Inode Table: 3097 - 3351
+    Data Blocks: 3352 - 98304
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 12:
+  Inode Range: 24481 - 26520
+  Block Range: 98305 - 106496
+  Layout:
+    Data bitmap: 272 - 272
+    Inode bitmap: 288 - 288
+    Inode Table: 3352 - 3606
+    Data Blocks: 3607 - 106496
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 13:
+  Inode Range: 26521 - 28560
+  Block Range: 106497 - 114688
+  Layout:
+    Data bitmap: 273 - 273
+    Inode bitmap: 289 - 289
+    Inode Table: 3607 - 3861
+    Data Blocks: 3862 - 114688
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 14:
+  Inode Range: 28561 - 30600
+  Block Range: 114689 - 122880
+  Layout:
+    Data bitmap: 274 - 274
+    Inode bitmap: 290 - 290
+    Inode Table: 3862 - 4116
+    Data Blocks: 4117 - 122880
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 15:
+  Inode Range: 30601 - 32640
+  Block Range: 122881 - 131072
+  Layout:
+    Data bitmap: 275 - 275
+    Inode bitmap: 291 - 291
+    Inode Table: 4117 - 4371
+    Data Blocks: 4372 - 131072
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 16:
+  Inode Range: 32641 - 34680
+  Block Range: 131073 - 139264
+  Layout:
+    Data bitmap: 131073 - 131073
+    Inode bitmap: 131089 - 131089
+    Inode Table: 131105 - 131359
+    Data Blocks: 131090 - 131104, 131360 - 139264
+  Free Inodes: 2038 (99%)
+  Free Blocks: 4079 (49%)
+  Total Directories: 1
+
+Group: 17:
+  Inode Range: 34681 - 36720
+  Block Range: 139265 - 147456
+  Layout:
+    Data bitmap: 131074 - 131074
+    Inode bitmap: 131090 - 131090
+    Inode Table: 131360 - 131614
+    Data Blocks: 131615 - 147456
+  Free Inodes: 2040 (100%)
+  Free Blocks: 0 (0%)
+  Total Directories: 0
+
+Group: 18:
+  Inode Range: 36721 - 38760
+  Block Range: 147457 - 155648
+  Layout:
+    Data bitmap: 131075 - 131075
+    Inode bitmap: 131091 - 131091
+    Inode Table: 131615 - 131869
+    Data Blocks: 131870 - 155648
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8188 (99%)
+  Total Directories: 0
+
+Group: 19:
+  Inode Range: 38761 - 40800
+  Block Range: 155649 - 163840
+  Layout:
+    Data bitmap: 131076 - 131076
+    Inode bitmap: 131092 - 131092
+    Inode Table: 131870 - 132124
+    Data Blocks: 132125 - 163840
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 20:
+  Inode Range: 40801 - 42840
+  Block Range: 163841 - 172032
+  Layout:
+    Data bitmap: 131077 - 131077
+    Inode bitmap: 131093 - 131093
+    Inode Table: 132125 - 132379
+    Data Blocks: 132380 - 172032
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 21:
+  Inode Range: 42841 - 44880
+  Block Range: 172033 - 180224
+  Layout:
+    Data bitmap: 131078 - 131078
+    Inode bitmap: 131094 - 131094
+    Inode Table: 132380 - 132634
+    Data Blocks: 132635 - 180224
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 22:
+  Inode Range: 44881 - 46920
+  Block Range: 180225 - 188416
+  Layout:
+    Data bitmap: 131079 - 131079
+    Inode bitmap: 131095 - 131095
+    Inode Table: 132635 - 132889
+    Data Blocks: 132890 - 188416
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 23:
+  Inode Range: 46921 - 48960
+  Block Range: 188417 - 196608
+  Layout:
+    Data bitmap: 131080 - 131080
+    Inode bitmap: 131096 - 131096
+    Inode Table: 132890 - 133144
+    Data Blocks: 133145 - 196608
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 24:
+  Inode Range: 48961 - 51000
+  Block Range: 196609 - 204800
+  Layout:
+    Data bitmap: 131081 - 131081
+    Inode bitmap: 131097 - 131097
+    Inode Table: 133145 - 133399
+    Data Blocks: 133400 - 204800
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 25:
+  Inode Range: 51001 - 53040
+  Block Range: 204801 - 212992
+  Layout:
+    Super Block: 204801 - 204801
+    Group Descriptor Table: 204802 - 204803
+    Group Descriptor Growth Blocks: 204804 - 205059
+    Data bitmap: 131082 - 131082
+    Inode bitmap: 131098 - 131098
+    Inode Table: 133400 - 133654
+    Data Blocks: 133655 - 212992
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 26:
+  Inode Range: 53041 - 55080
+  Block Range: 212993 - 221184
+  Layout:
+    Data bitmap: 131083 - 131083
+    Inode bitmap: 131099 - 131099
+    Inode Table: 133655 - 133909
+    Data Blocks: 133910 - 221184
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 27:
+  Inode Range: 55081 - 57120
+  Block Range: 221185 - 229376
+  Layout:
+    Super Block: 221185 - 221185
+    Group Descriptor Table: 221186 - 221187
+    Group Descriptor Growth Blocks: 221188 - 221443
+    Data bitmap: 131084 - 131084
+    Inode bitmap: 131100 - 131100
+    Inode Table: 133910 - 134164
+    Data Blocks: 134165 - 229376
+  Free Inodes: 2040 (100%)
+  Free Blocks: 7933 (96%)
+  Total Directories: 0
+
+Group: 28:
+  Inode Range: 57121 - 59160
+  Block Range: 229377 - 237568
+  Layout:
+    Data bitmap: 131085 - 131085
+    Inode bitmap: 131101 - 131101
+    Inode Table: 134165 - 134419
+    Data Blocks: 134420 - 237568
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 29:
+  Inode Range: 59161 - 61200
+  Block Range: 237569 - 245760
+  Layout:
+    Data bitmap: 131086 - 131086
+    Inode bitmap: 131102 - 131102
+    Inode Table: 134420 - 134674
+    Data Blocks: 134675 - 245760
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 30:
+  Inode Range: 61201 - 63240
+  Block Range: 245761 - 253952
+  Layout:
+    Data bitmap: 131087 - 131087
+    Inode bitmap: 131103 - 131103
+    Inode Table: 134675 - 134929
+    Data Blocks: 134930 - 253952
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 31:
+  Inode Range: 63241 - 65280
+  Block Range: 253953 - 262144
+  Layout:
+    Data bitmap: 131088 - 131088
+    Inode bitmap: 131104 - 131104
+    Inode Table: 134930 - 135184
+    Data Blocks: 135185 - 262144
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 32:
+  Inode Range: 65281 - 67320
+  Block Range: 262145 - 270336
+  Layout:
+    Data bitmap: 262145 - 262145
+    Inode bitmap: 262161 - 262161
+    Inode Table: 262177 - 262431
+    Data Blocks: 262162 - 262176, 262432 - 270336
+  Free Inodes: 2040 (100%)
+  Free Blocks: 6136 (74%)
+  Total Directories: 0
+
+Group: 33:
+  Inode Range: 67321 - 69360
+  Block Range: 270337 - 278528
+  Layout:
+    Data bitmap: 262146 - 262146
+    Inode bitmap: 262162 - 262162
+    Inode Table: 262432 - 262686
+    Data Blocks: 262687 - 278528
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 34:
+  Inode Range: 69361 - 71400
+  Block Range: 278529 - 286720
+  Layout:
+    Data bitmap: 262147 - 262147
+    Inode bitmap: 262163 - 262163
+    Inode Table: 262687 - 262941
+    Data Blocks: 262942 - 286720
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 35:
+  Inode Range: 71401 - 73440
+  Block Range: 286721 - 294912
+  Layout:
+    Data bitmap: 262148 - 262148
+    Inode bitmap: 262164 - 262164
+    Inode Table: 262942 - 263196
+    Data Blocks: 263197 - 294912
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 36:
+  Inode Range: 73441 - 75480
+  Block Range: 294913 - 303104
+  Layout:
+    Data bitmap: 262149 - 262149
+    Inode bitmap: 262165 - 262165
+    Inode Table: 263197 - 263451
+    Data Blocks: 263452 - 303104
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 37:
+  Inode Range: 75481 - 77520
+  Block Range: 303105 - 311296
+  Layout:
+    Data bitmap: 262150 - 262150
+    Inode bitmap: 262166 - 262166
+    Inode Table: 263452 - 263706
+    Data Blocks: 263707 - 311296
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 38:
+  Inode Range: 77521 - 79560
+  Block Range: 311297 - 319488
+  Layout:
+    Data bitmap: 262151 - 262151
+    Inode bitmap: 262167 - 262167
+    Inode Table: 263707 - 263961
+    Data Blocks: 263962 - 319488
+  Free Inodes: 2040 (100%)
+  Free Blocks: 8192 (100%)
+  Total Directories: 0
+
+Group: 39:
+  Inode Range: 79561 - 81600
+  Block Range: 319489 - 325615
+  Layout:
+    Data bitmap: 262152 - 262152
+    Inode bitmap: 262168 - 262168
+    Inode Table: 263962 - 264216
+    Data Blocks: 264217 - 325615
+  Free Inodes: 2040 (100%)
+  Free Blocks: 6127 (99%)
+  Total Directories: 0

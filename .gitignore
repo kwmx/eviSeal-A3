@@ -1,10 +1,28 @@
+# Working state: never commit vaults, private keys or scratch directories
 /work/
 vault/
+store/
+*.key
+*.pem
+!reference/*.pub.pem
+
+# Windows suite: new runs write to results/; the committed copy lives in evidence/windows/raw/
+/results/
+evidence/windows/raw/work/
+evidence/windows/raw/perf-inputs/
+
+# Large or third-party disk images (CFReDS is downloaded, not redistributed)
+/data/
+*.img
+*.dd
+*.bz2
+*.E01
+*.bin
+
+# Python and local environment
 __pycache__/
 *.pyc
 .env
 .env.*
-*.key
-*.pem
-!reference/*.pub.pem
+
 # Synthetic packages, public references and selected evidence are trackable.

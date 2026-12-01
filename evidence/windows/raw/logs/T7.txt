@@ -1,0 +1,29 @@
+$ pt-verify T7.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... T7.zip
+Fingerprint . 05952077a1a426b87c2fa8d8bd7429a1781b5260369152159f68d4fe8e5e3798
+
+Package structure ................. VALID   (13 files, 13711 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint e89ef8dc4c22e947…)
+Manifest file digests ............. FAILED  (10/11 files)
+    - custody/events.jsonl: size 858 != manifest 1520
+    - custody/events.jsonl: SHA-256 mismatch (manifest 1e8161562cae93c3…, computed cdb834b13c2bc67e…)
+    - custody/events.jsonl: SHA3-256 mismatch (manifest 0597a1a7386ad317…, computed 7a40bb986e6e386f…)
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... FAILED  (seq 1–1, head 40cb47de12f825a3…)
+    - certificate custody summary (seq 1–2, head ea9a7e7d376f6eb5…) disagrees with the replayed chain (seq 1–1, head 40cb47de12f825a3…)
+Event signatures .................. VALID   (1/1 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ FAILED  (0/1 batches)
+    - batch 1: covers events missing from the custody log
+Inclusion proofs .................. FAILED  (1/2)
+    - seq 2: event missing
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (1 events)
+
+RESULT: VERIFICATION FAILED
+exit code: 1

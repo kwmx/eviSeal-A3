@@ -1,5 +1,6 @@
-# Reconstructed A2 environment: not a verified build artifact.
-# After a successful build, replace this mutable tag with its recorded digest.
+# Fedora cross-check image (built and run on 30 Nov 2026 for the five A3 checks).
+# The base tag is mutable; record the resolved digest with `docker image inspect` when rebuilding.
+# The Windows 21-scenario suite uses harness/Dockerfile (same base and pins, plus jq and sleuthkit).
 FROM rust:1.100-bookworm
 
 RUN apt-get update \

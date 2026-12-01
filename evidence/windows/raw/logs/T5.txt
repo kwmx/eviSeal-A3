@@ -1,0 +1,25 @@
+$ pt-verify T5.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... T5.zip
+Fingerprint . d325b14207e15f032a63d074f9dc6e71df2b93e88632fa982c01919ada73d59d
+
+Package structure ................. VALID   (14 files, 17395 bytes)
+Package manifest signature ........ FAILED  (claimed signer examiner-02)
+    - signature does not verify with the supplied out-of-band public key(s)
+Manifest file digests ............. VALID   (12/12 files)
+Integrity certificate signature ... FAILED  
+    - certificate signature does not verify with the supplied public key(s)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–4, head c4a1c2a6fcc5a6b1…)
+Event signatures .................. VALID   (3/3 signed events valid, 1 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (2/2 batches)
+Inclusion proofs .................. VALID   (4/4)
+Ledger chain ...................... VALID   (2 entries, 2/2 batches anchored)
+Timestamp coherence ............... VALID   (4 events)
+
+RESULT: VERIFICATION FAILED
+exit code: 1

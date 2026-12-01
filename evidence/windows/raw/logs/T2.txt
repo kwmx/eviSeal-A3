@@ -1,0 +1,24 @@
+$ pt-verify T2.zip --pubkey vault/keys/examiner-01.pub.pem
+ProofTrail Independent Verification  (protocol prooftrail/1)
+
+Package ..... T2.zip
+Fingerprint . 05952077a1a426b87c2fa8d8bd7429a1781b5260369152159f68d4fe8e5e3798
+
+Package structure ................. VALID   (12 files, 13194 bytes)
+Package manifest signature ........ VALID   (ed25519, key examiner-01, fingerprint e89ef8dc4c22e947…)
+Manifest file digests ............. FAILED  (10/11 files)
+    - cover.md: listed in manifest but missing from package
+Integrity certificate signature ... VALID   (ed25519, key examiner-01)
+Exhibit digests (SHA-256) ......... VALID   (1/1)
+Exhibit digests (SHA3-256) ........ VALID   (1/1)
+Exhibit digests (MD5/SHA-1, info) . VALID   (reported, never relied on)
+Custody chain ..................... VALID   (seq 1–2, head ea9a7e7d376f6eb5…)
+Event signatures .................. VALID   (2/2 signed events valid, 0 unsigned)
+Authorization scope ............... VALID   (no authorizations recorded (not enforced))
+Merkle batch roots ................ VALID   (1/1 batches)
+Inclusion proofs .................. VALID   (2/2)
+Ledger chain ...................... VALID   (1 entries, 1/1 batches anchored)
+Timestamp coherence ............... VALID   (2 events)
+
+RESULT: VERIFICATION FAILED
+exit code: 1
