@@ -1,7 +1,7 @@
 # A3 submission record
 
 Repository: https://github.com/kwmx/eviSeal-A3
-Final evidence commit: `<FULL_COMMIT_HASH>` (fill in after the last push; also cite it in the report)
+Final evidence commit: `936de2a2e95a92f43387ca8994fd8b9b964f63a6` (fill in after the last push; also cite it in the report)
 Lab setup revision: `f97c8117bbb4` (original Dockerfile)
 
 ## Where each A3 requirement is met
