@@ -43,7 +43,7 @@ pt_out() { prooftrail "$@" </dev/null 2>&1 | tee -a "$LOG"; }
 evid() { grep -oE 'ev-[0-9a-f]{16}(-[0-9]+)?' | head -1; }
 field() { awk -F'|' -v n="$2" '{print $n}' <<<"$1"; }
 
-csv_desc() { awk -F, -v id="$1" '$1==id{print $2"|"$4"|"$5}' "$HERE/cases.csv"; }
+csv_desc() { awk -F, -v id="$1" '{sub(/\r$/,"")} $1==id{print $2"|"$4"|"$5}' "$HERE/cases.csv"; }   # tolerate CRLF (Windows checkout)
 
 decision_from_exit() {
   case "$1" in

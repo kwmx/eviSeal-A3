@@ -1,7 +1,8 @@
 # A3 submission record
 
 Repository: https://github.com/kwmx/eviSeal-A3
-Final evidence commit: `936de2a2e95a92f43387ca8994fd8b9b964f63a6` (fill in after the last push; also cite it in the report)
+Final evidence commit: `936de2a2e95a92f43387ca8994fd8b9b964f63a6` (raw results, harness, README)
+Submitted state: tag `a3-submission` (evidence commit plus the Windows line-ending fix found by the clean-clone test)
 Lab setup revision: `f97c8117bbb4` (original Dockerfile)
 
 ## Where each A3 requirement is met
@@ -21,4 +22,5 @@ Lab setup revision: `f97c8117bbb4` (original Dockerfile)
 - [ ] `evidence/windows/raw/results.csv` has 63 data rows.
 - [ ] `git ls-files | grep -Ei 'vault|\.key$|private'` prints nothing.
 - [ ] A fresh clone builds `harness/Dockerfile` and `bash harness/run_baseline.sh` reproduces the 11 / 10 / 0 summary.
-- [ ] The final commit hash is written above and in the report.
+- [x] The final commit hash is written above.
+- [ ] The report cites the tag `a3-submission` and its commit hash.
